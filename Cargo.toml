@@ -1,0 +1,3 @@
+[workspace]
+members = ["crates/test_cargo"]
+resolver = "3"

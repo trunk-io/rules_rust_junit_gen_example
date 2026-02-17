@@ -1,0 +1,17 @@
+load("@crates//:defs.bzl", "aliases", "all_crate_deps")
+load("//bazel/rust:defs.bzl", "rust_test")
+
+rust_test(
+    name = "lib_test",
+    srcs = ["src/lib.rs"],
+    aliases = aliases(
+        normal_dev = True,
+    ),
+    edition = "2024",
+    proc_macro_deps = all_crate_deps(
+        proc_macro_dev = True,
+    ),
+    deps = all_crate_deps(
+        normal_dev = True,
+    ),
+)
