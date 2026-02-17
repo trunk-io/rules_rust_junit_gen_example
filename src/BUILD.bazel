@@ -1,0 +1,7 @@
+load("//bazel/rust:defs.bzl", "rust_test")
+
+rust_test(
+    name = "lib_test",
+    srcs = ["lib.rs"],
+    edition = "2021",
+)
