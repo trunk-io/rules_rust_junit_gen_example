@@ -1,3 +1,5 @@
+"""Rust test rules to generate junit"""
+
 load("@rules_rust//rust:defs.bzl", _rust_test = "rust_test")
 load("@rules_shell//shell:sh_test.bzl", "sh_test")
 
